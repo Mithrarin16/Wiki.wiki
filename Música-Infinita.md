@@ -1,4 +1,5 @@
 **MELODIAS INFINITA**
+
 Esta es una enciclopedia colaborativa dedicada al fascinante mundo de la música! En esta wiki, exploramos todos los rincones del universo musical, desde los géneros y estilos más populares 
 hasta los artistas, álbumes y movimientos que han marcado la historia. Ya seas un aficionado a la música, un experto en teoría musical, o simplemente estés buscando descubrir nuevos sonidos, 
 aquí encontrarás información detallada, análisis profundos y una comunidad apasionada dispuesta a compartir su amor por la música.
